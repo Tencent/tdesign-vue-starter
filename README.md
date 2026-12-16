@@ -8,13 +8,14 @@
 </p>
 
 <p align="center">
-  <a href="https://nodejs.org/en/about/releases/"><img src="https://img.shields.io/node/v/vite.svg" alt="node compatility"></a>
+  <a href="https://nodejs.org/en/about/releases/"><img src="https://img.shields.io/node/v/vite.svg" alt="node compatibility"></a>
   <a href="https://github.com/Tencent/tdesign-vue/blob/develop/LICENSE">
     <img src="https://img.shields.io/npm/l/tdesign-vue.svg?sanitize=true" alt="License">
   </a>
 </p>
 
-English | [简体中文](./README-zh_CN.md) 
+English | [简体中文](./README-zh_CN.md)
+
 ### Introduction
 
 TDesign Vue Starter is a TDesign-based project developed with `Vue2`, `Vite`. It can be customized theme configuration, and aims to provide project out-of-the-box, configuration-style middle and background projects.
@@ -39,7 +40,7 @@ TDesign Vue Starter is a TDesign-based project developed with `Vue2`, `Vite`. It
 
 ### Usage
 
-> Initialize project with our CLI tool `tdesign-starter-cli` 
+> Initialize project with our CLI tool `tdesign-starter-cli`
 
 ```bash
 ## install tdesign-starter-cli
@@ -68,7 +69,6 @@ npm run build
 ## build for test
 npm run build:test
 ```
-
 
 ### Contributing Guide
 
