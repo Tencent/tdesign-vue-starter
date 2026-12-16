@@ -6,7 +6,7 @@ class DetailBase {
    *
    * @memberOf DetailBase
    */
-  getRadioOpetions() {
+  getRadioOptions() {
     return [
       {
         label: 'Web',
